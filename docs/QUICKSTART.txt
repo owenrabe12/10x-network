@@ -1,0 +1,88 @@
+===============================================
+10X ULTRA NETWORK - QUICK START
+===============================================
+
+BEFORE YOU START:
+1. You need Node.js installed (nodejs.org)
+2. A free Supabase account (supabase.com)
+3. A free Vercel account (vercel.com)
+
+===============================================
+STEP 1: SUPABASE SETUP (10 minutes)
+===============================================
+
+1. Go to supabase.com → Create Project
+2. Wait for initialization
+3. Go to SQL Editor → New Query
+4. Copy entire SQL code from SETUP_GUIDE.md → Paste → Run
+5. Go to Settings → API → Copy:
+   - Project URL
+   - Anon Key
+
+===============================================
+STEP 2: LOCAL SETUP (5 minutes)
+===============================================
+
+1. Open terminal in project folder
+2. Run: npm install
+3. Create .env.local with:
+   VITE_SUPABASE_URL=your-url-here
+   VITE_SUPABASE_KEY=your-key-here
+   VITE_MASTER_PASSWORD=welcome123
+4. Run: npm run dev
+5. Open http://localhost:3000
+
+===============================================
+STEP 3: TEST LOCALLY (5 minutes)
+===============================================
+
+1. Enter master password
+2. Sign up new account
+3. Check confirmation email
+4. Sign in
+5. Send test message
+6. Done!
+
+===============================================
+STEP 4: DEPLOY TO VERCEL (5 minutes)
+===============================================
+
+Option A: With GitHub
+- Push code to GitHub
+- Go to vercel.com → New Project → Import repo
+- Add 3 environment variables (same as .env.local)
+- Deploy
+
+Option B: Without GitHub
+- Go to vercel.com → New Project
+- Upload your project folder
+- Add environment variables
+- Deploy
+
+===============================================
+CREDENTIALS TO SAVE
+===============================================
+
+Save these somewhere secure:
+□ Supabase Project URL
+□ Supabase Anon Key
+□ Master Password (you chose this)
+□ Vercel Project URL (you'll get after deploy)
+
+===============================================
+NEXT STEPS
+===============================================
+
+1. Customize site name (in code or ask Claude Code)
+2. Invite your group with the Vercel URL
+3. Share the master password securely (encrypted email)
+4. Start chatting!
+
+===============================================
+NEED HELP?
+===============================================
+
+Read SETUP_GUIDE.md for detailed troubleshooting
+or give all files to Claude Code and ask it to build
+
+===============================================
